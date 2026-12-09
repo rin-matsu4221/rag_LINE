@@ -1,0 +1,11 @@
+[
+  { "kind": "metrics", "patch": { "embedding_info": { "device": "cuda", "revision": "legacy", "peak_vram_bytes": 1024 } } },
+  { "kind": "request", "patch": { "history": [{"role":"user","content":"質問"}] } },
+  { "kind": "request", "patch": { "history": [{"role":"assistant","content":"回答"},{"role":"user","content":"質問"}] } },
+  { "kind": "rewrite", "patch": { "rewrite_status":"failed", "rewrite_error_code":"TIMEOUT", "rewritten_query":"推測で追加した物件名" } },
+  { "kind": "rewrite", "patch": { "rewrite_status":"failed", "rewrite_error_code":null } },
+  { "kind": "rewrite", "patch": { "rewrite_error_code":"TIMEOUT" } },
+  { "kind": "rewrite", "patch": { "rewrite_status":"failed", "rewrite_error_code":"TIMEOUT", "clarification_question":"どの物件についてですか？" } },
+  { "kind": "rewrite", "patch": { "rewrite_status":"success", "rewritten_query":"勝手に選んだ物件", "clarification_question":"どの物件についてですか？" } },
+  { "kind": "retrieval", "patch": { "chunks":[{"chunk_id":"id-1","rank":2,"distance":0.2,"source_text":"根拠","context":null,"property_name":null,"evidence_sha256":"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"}] } }
+]

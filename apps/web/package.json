@@ -1,0 +1,22 @@
+{
+  "name": "@research/line-web",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --hostname 127.0.0.1 --port 3100",
+    "build": "next build --webpack",
+    "start": "next start --hostname 127.0.0.1 --port 3100"
+  },
+  "dependencies": {
+    "@line/liff": "2.31.2",
+    "@research/contracts": "0.1.0",
+    "chromadb": "3.5.0",
+    "next": "16.4.6",
+    "react": "19.3.0",
+    "react-dom": "19.3.0"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.14",
+    "@types/react-dom": "19.2.3"
+  }
+}

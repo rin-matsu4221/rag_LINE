@@ -1,0 +1,252 @@
+{
+  "version": 1,
+  "legacy": "436ce79d4cd26eb77a1eac48832621e0e2238d15dd26aad64248ab9d7b739c62",
+  "bindings": {
+    "436ce79d4cd26eb77a1eac48832621e0e2238d15dd26aad64248ab9d7b739c62": {
+      "version": 1,
+      "backend": "pinecone",
+      "api_version": "2026-07",
+      "namespace": "chroma-20261113-v1",
+      "created_at": "2026-11-13T04:30:52.490168+00:00",
+      "models": {
+        "sarashina3-embedding": {
+          "index": "property-chunks-sarashina3-embedding",
+          "host": "property-chunks-sarashina3-embedding-afr4xmc.svc.aped-4627-b74a.pinecone.io",
+          "dimensions": 1536,
+          "count": 254,
+          "source_collection_id": "249c1c0a-30a3-41d7-a0b6-33cc2294bd17",
+          "source_sha256": "1dc02ea3057d2dca193614d2899ff1a24bc61588f740c44c7bf184239e8d2d99",
+          "ids_sha256": "d5bd17f7eda6d82bebd25492b8c1e342b6d71d4119c471c6fb1aef362dd39e47"
+        },
+        "BAAI/bge-m3": {
+          "index": "property-chunks-bge-m3",
+          "host": "property-chunks-bge-m3-afr4xmc.svc.aped-4627-b74a.pinecone.io",
+          "dimensions": 1024,
+          "count": 254,
+          "source_collection_id": "98114d3d-119e-46ee-85cf-49c2f6f2b5bf",
+          "source_sha256": "03fa19ac63beb07fa5bb24381bcb81a6bffd049b8c2c73c4192c475b3c5213a5",
+          "ids_sha256": "d5bd17f7eda6d82bebd25492b8c1e342b6d71d4119c471c6fb1aef362dd39e47"
+        },
+        "text-embedding-3-small": {
+          "index": "property-chunks-openai-small",
+          "host": "property-chunks-openai-small-afr4xmc.svc.aped-4627-b74a.pinecone.io",
+          "dimensions": 1536,
+          "count": 254,
+          "source_collection_id": "a4b0753e-64d2-4873-b26b-aeef1ef8bccf",
+          "source_sha256": "7321804539e13d508713f10c67ffb1751276ad11df3769a8823d8c01f5418c09",
+          "ids_sha256": "d5bd17f7eda6d82bebd25492b8c1e342b6d71d4119c471c6fb1aef362dd39e47"
+        },
+        "text-embedding-3-large": {
+          "index": "property-chunks-openai-large",
+          "host": "property-chunks-openai-large-afr4xmc.svc.aped-4627-b74a.pinecone.io",
+          "dimensions": 3072,
+          "count": 254,
+          "source_collection_id": "6abadf67-aa11-42ca-9994-cedf3681b266",
+          "source_sha256": "c27a21e77a4f98e1a7efa394a83541e2269180e29a31fed8921a0146d4024be5",
+          "ids_sha256": "d5bd17f7eda6d82bebd25492b8c1e342b6d71d4119c471c6fb1aef362dd39e47"
+        },
+        "cl-nagoya/ruri-v3-310m": {
+          "index": "property-chunks-ruri",
+          "host": "property-chunks-ruri-afr4xmc.svc.aped-4627-b74a.pinecone.io",
+          "dimensions": 768,
+          "count": 254,
+          "source_collection_id": "5c055771-4078-49f9-907e-5aa6a907ce33",
+          "source_sha256": "3b34758e06c98b975a326074840bdc309be83efdb3f7fc70436252b6e4737cc2",
+          "ids_sha256": "d5bd17f7eda6d82bebd25492b8c1e342b6d71d4119c471c6fb1aef362dd39e47"
+        }
+      }
+    },
+    "388025db2fb19f42773358990be07dfb79a3490129406f011329d78c85cfcd00": {
+      "version": 1,
+      "backend": "pinecone",
+      "api_version": "2026-07",
+      "namespace": "chroma-20261113-v1",
+      "created_at": "2026-11-13T04:30:52.490168+00:00",
+      "models": {
+        "sarashina3-embedding": {
+          "index": "property-chunks-sarashina3-embedding",
+          "host": "property-chunks-sarashina3-embedding-afr4xmc.svc.aped-4627-b74a.pinecone.io",
+          "dimensions": 1536,
+          "count": 254,
+          "source_collection_id": "249c1c0a-30a3-41d7-a0b6-33cc2294bd17",
+          "source_sha256": "1dc02ea3057d2dca193614d2899ff1a24bc61588f740c44c7bf184239e8d2d99",
+          "ids_sha256": "d5bd17f7eda6d82bebd25492b8c1e342b6d71d4119c471c6fb1aef362dd39e47"
+        },
+        "BAAI/bge-m3": {
+          "index": "property-chunks-bge-m3",
+          "host": "property-chunks-bge-m3-afr4xmc.svc.aped-4627-b74a.pinecone.io",
+          "dimensions": 1024,
+          "count": 254,
+          "source_collection_id": "98114d3d-119e-46ee-85cf-49c2f6f2b5bf",
+          "source_sha256": "03fa19ac63beb07fa5bb24381bcb81a6bffd049b8c2c73c4192c475b3c5213a5",
+          "ids_sha256": "d5bd17f7eda6d82bebd25492b8c1e342b6d71d4119c471c6fb1aef362dd39e47"
+        },
+        "text-embedding-3-small": {
+          "index": "property-chunks-openai-small",
+          "host": "property-chunks-openai-small-afr4xmc.svc.aped-4627-b74a.pinecone.io",
+          "dimensions": 1536,
+          "count": 254,
+          "source_collection_id": "a4b0753e-64d2-4873-b26b-aeef1ef8bccf",
+          "source_sha256": "7321804539e13d508713f10c67ffb1751276ad11df3769a8823d8c01f5418c09",
+          "ids_sha256": "d5bd17f7eda6d82bebd25492b8c1e342b6d71d4119c471c6fb1aef362dd39e47"
+        },
+        "text-embedding-3-large": {
+          "index": "property-chunks-openai-large",
+          "host": "property-chunks-openai-large-afr4xmc.svc.aped-4627-b74a.pinecone.io",
+          "dimensions": 3072,
+          "count": 254,
+          "source_collection_id": "6abadf67-aa11-42ca-9994-cedf3681b266",
+          "source_sha256": "c27a21e77a4f98e1a7efa394a83541e2269180e29a31fed8921a0146d4024be5",
+          "ids_sha256": "d5bd17f7eda6d82bebd25492b8c1e342b6d71d4119c471c6fb1aef362dd39e47"
+        },
+        "cl-nagoya/ruri-v3-310m": {
+          "index": "property-chunks-ruri",
+          "host": "property-chunks-ruri-afr4xmc.svc.aped-4627-b74a.pinecone.io",
+          "dimensions": 768,
+          "count": 254,
+          "source_collection_id": "5c055771-4078-49f9-907e-5aa6a907ce33",
+          "source_sha256": "3b34758e06c98b975a326074840bdc309be83efdb3f7fc70436252b6e4737cc2",
+          "ids_sha256": "d5bd17f7eda6d82bebd25492b8c1e342b6d71d4119c471c6fb1aef362dd39e47"
+        }
+      }
+    },
+    "ee7fdc764a2e5642939da72015d9730b5ee8f7c206ea5d09f12e5e886bd27368": {
+      "version": 2,
+      "backend": "pinecone",
+      "api_version": "2026-07",
+      "namespace": "web-20261120-v2-1603dab3",
+      "created_at": "2026-11-20T05:05:37.910427+00:00",
+      "models": {
+        "sarashina3-embedding": {
+          "index": "property-chunks-sarashina3-embedding",
+          "host": "property-chunks-sarashina3-embedding-afr4xmc.svc.aped-4627-b74a.pinecone.io",
+          "dimensions": 1536,
+          "count": 395,
+          "source_collection_id": "pinecone:web-20261120-v2-1603dab3:1603dab39dccab1c5fc3687c6052802a3a9e73b0510ce6a15bf80c6d5bf16ef0",
+          "source_sha256": "78eab4427eed2e905c8f2eb4f0f1f801ede22acfe57230872ac3f0702fb6372a",
+          "ids_sha256": "b9878abae45c86d7496576d46d62be9c0b237de7b6727fb818dcb103503e96c6"
+        },
+        "BAAI/bge-m3": {
+          "index": "property-chunks-bge-m3",
+          "host": "property-chunks-bge-m3-afr4xmc.svc.aped-4627-b74a.pinecone.io",
+          "dimensions": 1024,
+          "count": 395,
+          "source_collection_id": "pinecone:web-20261120-v2-1603dab3:1603dab39dccab1c5fc3687c6052802a3a9e73b0510ce6a15bf80c6d5bf16ef0",
+          "source_sha256": "539a4968ee70910134849f9287c7ee97c83066507a85502caee798aa76d7ee1d",
+          "ids_sha256": "b9878abae45c86d7496576d46d62be9c0b237de7b6727fb818dcb103503e96c6"
+        },
+        "text-embedding-3-small": {
+          "index": "property-chunks-openai-small",
+          "host": "property-chunks-openai-small-afr4xmc.svc.aped-4627-b74a.pinecone.io",
+          "dimensions": 1536,
+          "count": 395,
+          "source_collection_id": "pinecone:web-20261120-v2-1603dab3:1603dab39dccab1c5fc3687c6052802a3a9e73b0510ce6a15bf80c6d5bf16ef0",
+          "source_sha256": "e3d36f3d437e2ca53f4fdf637b1c2f8ce6c160eff45fc7d1c290e88160865485",
+          "ids_sha256": "b9878abae45c86d7496576d46d62be9c0b237de7b6727fb818dcb103503e96c6"
+        },
+        "text-embedding-3-large": {
+          "index": "property-chunks-openai-large",
+          "host": "property-chunks-openai-large-afr4xmc.svc.aped-4627-b74a.pinecone.io",
+          "dimensions": 3072,
+          "count": 395,
+          "source_collection_id": "pinecone:web-20261120-v2-1603dab3:1603dab39dccab1c5fc3687c6052802a3a9e73b0510ce6a15bf80c6d5bf16ef0",
+          "source_sha256": "c45899d2ff6a44da886bd50de862f70058af03bbb8ae79d9747a37d12b814e28",
+          "ids_sha256": "b9878abae45c86d7496576d46d62be9c0b237de7b6727fb818dcb103503e96c6"
+        }
+      },
+      "corpus_version": "web-20261120-v2"
+    },
+    "87faf3b679c5548c0de31380fe53e03a1a730106a02ff1784e9d492ffdc619af": {
+      "version": 2,
+      "backend": "pinecone",
+      "api_version": "2026-07",
+      "namespace": "web-20261120-v2-d866e7d9",
+      "created_at": "2026-11-20T05:23:29.240267+00:00",
+      "models": {
+        "sarashina3-embedding": {
+          "index": "property-chunks-sarashina3-embedding",
+          "host": "property-chunks-sarashina3-embedding-afr4xmc.svc.aped-4627-b74a.pinecone.io",
+          "dimensions": 1536,
+          "count": 395,
+          "source_collection_id": "pinecone:web-20261120-v2-d866e7d9:d866e7d94f40308a322e0015fa23407b6c23ba6d3dd9727bf33fb332c9a705cd",
+          "source_sha256": "314219c8e50a3d4e6e637d1f06770478d91b582b520d8126f489687998227b22",
+          "ids_sha256": "53717205ac3a5be3d584532d60db94a0fd0ef5752dc59b44d84f7faf9ca3f459"
+        },
+        "BAAI/bge-m3": {
+          "index": "property-chunks-bge-m3",
+          "host": "property-chunks-bge-m3-afr4xmc.svc.aped-4627-b74a.pinecone.io",
+          "dimensions": 1024,
+          "count": 395,
+          "source_collection_id": "pinecone:web-20261120-v2-d866e7d9:d866e7d94f40308a322e0015fa23407b6c23ba6d3dd9727bf33fb332c9a705cd",
+          "source_sha256": "1c9e2d2211bbb63a778bbe748d395509c0790f16c6bc344fbb3731074ef1d684",
+          "ids_sha256": "53717205ac3a5be3d584532d60db94a0fd0ef5752dc59b44d84f7faf9ca3f459"
+        },
+        "text-embedding-3-small": {
+          "index": "property-chunks-openai-small",
+          "host": "property-chunks-openai-small-afr4xmc.svc.aped-4627-b74a.pinecone.io",
+          "dimensions": 1536,
+          "count": 395,
+          "source_collection_id": "pinecone:web-20261120-v2-d866e7d9:d866e7d94f40308a322e0015fa23407b6c23ba6d3dd9727bf33fb332c9a705cd",
+          "source_sha256": "f93d7d99e997d7a72072ddbf717e2962081f05f5510a025e27c34a6f1ca84541",
+          "ids_sha256": "53717205ac3a5be3d584532d60db94a0fd0ef5752dc59b44d84f7faf9ca3f459"
+        },
+        "text-embedding-3-large": {
+          "index": "property-chunks-openai-large",
+          "host": "property-chunks-openai-large-afr4xmc.svc.aped-4627-b74a.pinecone.io",
+          "dimensions": 3072,
+          "count": 395,
+          "source_collection_id": "pinecone:web-20261120-v2-d866e7d9:d866e7d94f40308a322e0015fa23407b6c23ba6d3dd9727bf33fb332c9a705cd",
+          "source_sha256": "01d7daa38cb70ca919362a4b24448ea9e04fbd423cc91f54eede6073ab3b0f53",
+          "ids_sha256": "53717205ac3a5be3d584532d60db94a0fd0ef5752dc59b44d84f7faf9ca3f459"
+        }
+      },
+      "corpus_version": "web-20261120-v2"
+    },
+    "01b227480b28103142830faa6cd6950f6982f0cb8a361867b1f09a748abd9be8": {
+      "version": 2,
+      "backend": "pinecone",
+      "api_version": "2026-07",
+      "namespace": "web-rebuild-20261202-v1-e39a7088",
+      "created_at": "2026-12-02T04:03:49.283724+00:00",
+      "models": {
+        "sarashina3-embedding": {
+          "index": "property-chunks-sarashina3-embedding",
+          "host": "property-chunks-sarashina3-embedding-afr4xmc.svc.aped-4627-b74a.pinecone.io",
+          "dimensions": 1536,
+          "count": 275,
+          "source_collection_id": "pinecone:web-rebuild-20261202-v1-e39a7088:e39a70886b94c7038d20b7716b298010326de06c7c3ad0210bffd6d3dee90972",
+          "source_sha256": "f4b1d83ddcd72a595d3c862e65992d0ac40947ca76506ec95eaf44da29ffc49e",
+          "ids_sha256": "a37903f4f5c02546ad77790e86a2abfe447e04d286a1b1211ec9f85328eda250"
+        },
+        "BAAI/bge-m3": {
+          "index": "property-chunks-bge-m3",
+          "host": "property-chunks-bge-m3-afr4xmc.svc.aped-4627-b74a.pinecone.io",
+          "dimensions": 1024,
+          "count": 275,
+          "source_collection_id": "pinecone:web-rebuild-20261202-v1-e39a7088:e39a70886b94c7038d20b7716b298010326de06c7c3ad0210bffd6d3dee90972",
+          "source_sha256": "e00454a2bc446f7c7a91cc535015452aa65281663983d9d87061df7105d08c1a",
+          "ids_sha256": "a37903f4f5c02546ad77790e86a2abfe447e04d286a1b1211ec9f85328eda250"
+        },
+        "text-embedding-3-small": {
+          "index": "property-chunks-openai-small",
+          "host": "property-chunks-openai-small-afr4xmc.svc.aped-4627-b74a.pinecone.io",
+          "dimensions": 1536,
+          "count": 275,
+          "source_collection_id": "pinecone:web-rebuild-20261202-v1-e39a7088:e39a70886b94c7038d20b7716b298010326de06c7c3ad0210bffd6d3dee90972",
+          "source_sha256": "78f6ef80d08f3dff5e504f396c7ded140ead087dcdcfbafef30cb97832a6cb81",
+          "ids_sha256": "a37903f4f5c02546ad77790e86a2abfe447e04d286a1b1211ec9f85328eda250"
+        },
+        "text-embedding-3-large": {
+          "index": "property-chunks-openai-large",
+          "host": "property-chunks-openai-large-afr4xmc.svc.aped-4627-b74a.pinecone.io",
+          "dimensions": 3072,
+          "count": 275,
+          "source_collection_id": "pinecone:web-rebuild-20261202-v1-e39a7088:e39a70886b94c7038d20b7716b298010326de06c7c3ad0210bffd6d3dee90972",
+          "source_sha256": "17e5158cef857bd714fb7fca14f773bd8798aaed7feeaf1aa8ef4a5a1da0e978",
+          "ids_sha256": "a37903f4f5c02546ad77790e86a2abfe447e04d286a1b1211ec9f85328eda250"
+        }
+      },
+      "corpus_version": "web-rebuild-20261202-v1"
+    }
+  }
+}

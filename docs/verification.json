@@ -1,0 +1,17 @@
+{
+  "date": "2026-10-30",
+  "timezone": "Asia/Tokyo",
+  "deliveryScope": "development",
+  "implementation": "development-implemented",
+  "nodeTests": { "reportedPassed": 27, "failed": 0, "businessScenarios": 25, "databaseReopenScenarios": 1, "parentTestCount": 1, "database": "PGlite 0.5.13", "externalApis": "mock" },
+  "pythonTests": { "passed": 99, "failed": 0, "externalApis": "mock", "deepevalVersion": "4.2.8" },
+  "typecheck": "passed",
+  "pythonLintAndFormat": "passed",
+  "contractSchemaCheck": "passed",
+  "productionBuild": "passed",
+  "localHttpSmoke": { "status": "passed", "ports": [3100, 8100], "checks": ["next-home", "liff-shell", "webhook-signature-rejection", "rag-auth-rejection"], "externalConnections": false, "spawnedProcessesStopped": true },
+  "sourceAudit": { "importedFilesWithUnchangedSourceHash": 49, "promptsIdentical": true, "sourceCommit": null },
+  "liveServiceVerification": "not-performed",
+  "formalExperimentReady": false,
+  "outstanding": ["new external credentials", "native PostgreSQL/Neon concurrency and migration", "LINE Messaging delivery and Login verification", "LIFF device verification", "HTTPS tunnel", "4-model live RAG and BGE proof", "actual DeepEval scoring", "backup/PITR/restore", "confirmed formal research conditions", "long-running load and restart tests"]
+}

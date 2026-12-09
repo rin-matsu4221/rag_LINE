@@ -1,0 +1,23 @@
+[
+  {
+    "property_name": "物件A",
+    "source_text": "原文\n根拠",
+    "labeled_content": "{\"property_name\":\"物件A\",\"source_text\":\"原文\\n根拠\"}",
+    "labeled_hash": "f6222fc10d396e4a23b0057f4444272259ae7bd46b6e201a63bfaca10276b30f",
+    "legacy_hash": "bcda0f66c54f51b946b8784729462e56264bdb996ff61cb25d579c34e54bf47e"
+  },
+  {
+    "property_name": null,
+    "source_text": "本文のみ",
+    "labeled_content": "{\"property_name\":null,\"source_text\":\"本文のみ\"}",
+    "labeled_hash": "3d3a1a4a9c8578e86b8b8ff7f97ae0d5e8c36b25a1ff977e4864536357732748",
+    "legacy_hash": "9ca10d2488a964681c68d5636c916b7766c86aad95b535ff5d9a9971248b503f"
+  },
+  {
+    "property_name": "物件「B」🏠",
+    "source_text": "\"引用\"と\\パス\r\n徒歩7分",
+    "labeled_content": "{\"property_name\":\"物件「B」🏠\",\"source_text\":\"\\\"引用\\\"と\\\\パス\\r\\n徒歩7分\"}",
+    "labeled_hash": "e43b0b5d64ff6d8b67af71d3308157cc3b14a24821aecee637350cd603ae692c",
+    "legacy_hash": "9eeda21b25c09c9dad3e03068e6718b49c53cab3501f5ebc25eb8583e9fe87bd"
+  }
+]

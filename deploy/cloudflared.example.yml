@@ -1,0 +1,14 @@
+# Example only. Provision a NEW tunnel/hostname for this LINE project.
+tunnel: REPLACE_WITH_LINE_TUNNEL_UUID
+credentials-file: C:/replace-with-private-location/line-tunnel.json
+ingress:
+  - hostname: line-research.example.com
+    path: ^/api/line/webhook$
+    service: http://127.0.0.1:3100
+  - hostname: line-research.example.com
+    path: ^/api/liff/.*$
+    service: http://127.0.0.1:3100
+  - hostname: line-research.example.com
+    path: ^/(liff/?|_next/.*|favicon.ico)?$
+    service: http://127.0.0.1:3100
+  - service: http_status:404

@@ -1,0 +1,35 @@
+[project]
+name = "embedding-research-rag-line"
+version = "0.1.0"
+description = "Independent LINE research RAG service and offline evaluation"
+requires-python = ">=3.12,<3.14"
+dependencies = [
+  "fastapi==0.143.0",
+  "pydantic==2.14.1",
+  "pydantic-settings==2.15.0",
+  "uvicorn==0.54.0",
+  "httpx==0.28.1",
+]
+
+[project.optional-dependencies]
+pinecone = ["openai==3.29.0"]
+cloud = ["openai==3.29.0", "chromadb==1.5.9"]
+evaluation = ["deepeval==4.2.8", "openai==3.29.0", "chromadb==1.5.9"]
+
+[dependency-groups]
+dev = ["pytest==9.1.1", "pytest-asyncio==1.4.0", "ruff==0.17.0", "jsonschema==4.26.0"]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+testpaths = ["services/rag/tests", "evaluation/tests"]
+pythonpath = ["services/rag/src", "."]
+asyncio_mode = "auto"
+
+[tool.ruff]
+target-version = "py312"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]

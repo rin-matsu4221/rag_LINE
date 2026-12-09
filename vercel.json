@@ -1,0 +1,33 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "regions": ["hnd1"],
+  "services": {
+    "web": {
+      "root": "apps/web",
+      "framework": "nextjs",
+      "installCommand": "cd ../.. && npm ci",
+      "buildCommand": "npm run build",
+      "bindings": [{ "type": "service", "service": "work", "format": "url", "env": "WORKER_INTERNAL_URL" }],
+      "functions": {
+        "src/app/api/work/generation/route.ts": { "maxDuration": 300, "experimentalTriggers": [{ "type": "queue/v2beta", "topic": "rag-line-generation-v3", "maxConcurrency": 2, "retryAfterSeconds": 5 }] },
+        "src/app/api/work/delivery/route.ts": { "maxDuration": 300, "experimentalTriggers": [{ "type": "queue/v2beta", "topic": "rag-line-delivery-v3", "maxConcurrency": 1, "retryAfterSeconds": 5 }] },
+        "src/app/api/work/logs/route.ts": { "maxDuration": 300, "experimentalTriggers": [{ "type": "queue/v2beta", "topic": "rag-line-logs-v3", "maxConcurrency": 1, "retryAfterSeconds": 5 }] },
+        "src/app/api/work/maintenance/route.ts": { "maxDuration": 300, "experimentalTriggers": [{ "type": "queue/v2beta", "topic": "rag-line-maintenance-v3", "maxConcurrency": 1, "retryAfterSeconds": 5 }] },
+        "src/app/api/work/probe/route.ts": { "maxDuration": 300, "experimentalTriggers": [{ "type": "queue/v2beta", "topic": "rag-line-probe-v3", "maxConcurrency": 1, "retryAfterSeconds": 5 }] }
+      }
+    },
+    "work": { "root": ".", "runtime": "container", "entrypoint": "Dockerfile.functions" }
+  },
+  "rewrites": [
+    { "source": "/", "destination": { "service": "web" } },
+    { "source": "/loan", "destination": { "service": "web" } },
+    { "source": "/liff", "destination": { "service": "web" } },
+    { "source": "/liff/", "destination": { "service": "web" } },
+    { "source": "/_next/:path*", "destination": { "service": "web" } },
+    { "source": "/corpus-assets/:path*", "destination": { "service": "web" } },
+    { "source": "/favicon.ico", "destination": { "service": "web" } },
+    { "source": "/api/health", "destination": { "service": "web" } },
+    { "source": "/api/line/webhook", "destination": { "service": "web" } },
+    { "source": "/api/liff/:path*", "destination": { "service": "web" } }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "version": 2,
+  "backend": "pinecone",
+  "api_version": "2026-07",
+  "namespace": "web-rebuild-20261202-v1-e39a7088",
+  "created_at": "2026-12-02T04:03:49.283724+00:00",
+  "models": {
+    "sarashina3-embedding": {
+      "index": "property-chunks-sarashina3-embedding",
+      "host": "property-chunks-sarashina3-embedding-afr4xmc.svc.aped-4627-b74a.pinecone.io",
+      "dimensions": 1536,
+      "count": 275,
+      "source_collection_id": "pinecone:web-rebuild-20261202-v1-e39a7088:e39a70886b94c7038d20b7716b298010326de06c7c3ad0210bffd6d3dee90972",
+      "source_sha256": "f4b1d83ddcd72a595d3c862e65992d0ac40947ca76506ec95eaf44da29ffc49e",
+      "ids_sha256": "a37903f4f5c02546ad77790e86a2abfe447e04d286a1b1211ec9f85328eda250"
+    },
+    "BAAI/bge-m3": {
+      "index": "property-chunks-bge-m3",
+      "host": "property-chunks-bge-m3-afr4xmc.svc.aped-4627-b74a.pinecone.io",
+      "dimensions": 1024,
+      "count": 275,
+      "source_collection_id": "pinecone:web-rebuild-20261202-v1-e39a7088:e39a70886b94c7038d20b7716b298010326de06c7c3ad0210bffd6d3dee90972",
+      "source_sha256": "e00454a2bc446f7c7a91cc535015452aa65281663983d9d87061df7105d08c1a",
+      "ids_sha256": "a37903f4f5c02546ad77790e86a2abfe447e04d286a1b1211ec9f85328eda250"
+    },
+    "text-embedding-3-small": {
+      "index": "property-chunks-openai-small",
+      "host": "property-chunks-openai-small-afr4xmc.svc.aped-4627-b74a.pinecone.io",
+      "dimensions": 1536,
+      "count": 275,
+      "source_collection_id": "pinecone:web-rebuild-20261202-v1-e39a7088:e39a70886b94c7038d20b7716b298010326de06c7c3ad0210bffd6d3dee90972",
+      "source_sha256": "78f6ef80d08f3dff5e504f396c7ded140ead087dcdcfbafef30cb97832a6cb81",
+      "ids_sha256": "a37903f4f5c02546ad77790e86a2abfe447e04d286a1b1211ec9f85328eda250"
+    },
+    "text-embedding-3-large": {
+      "index": "property-chunks-openai-large",
+      "host": "property-chunks-openai-large-afr4xmc.svc.aped-4627-b74a.pinecone.io",
+      "dimensions": 3072,
+      "count": 275,
+      "source_collection_id": "pinecone:web-rebuild-20261202-v1-e39a7088:e39a70886b94c7038d20b7716b298010326de06c7c3ad0210bffd6d3dee90972",
+      "source_sha256": "17e5158cef857bd714fb7fca14f773bd8798aaed7feeaf1aa8ef4a5a1da0e978",
+      "ids_sha256": "a37903f4f5c02546ad77790e86a2abfe447e04d286a1b1211ec9f85328eda250"
+    }
+  },
+  "corpus_version": "web-rebuild-20261202-v1"
+}

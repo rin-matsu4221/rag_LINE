@@ -1,0 +1,20 @@
+{
+  "request": {
+    "version": 1,
+    "execution_id": "92a0dd4a-9539-42be-a6bb-a325a70bd89f",
+    "client_request_id": "99258d96-2c32-4563-b124-239d845ef37e",
+    "embedding_model": "sarashina3-embedding",
+    "query": "駐車場はありますか？",
+    "history": []
+  },
+  "events": [
+    { "version": 1, "execution_id": "92a0dd4a-9539-42be-a6bb-a325a70bd89f", "sequence": 0, "type": "progress", "stage": "waiting" },
+    { "version": 1, "execution_id": "92a0dd4a-9539-42be-a6bb-a325a70bd89f", "sequence": 1, "type": "heartbeat" },
+    { "version": 1, "execution_id": "92a0dd4a-9539-42be-a6bb-a325a70bd89f", "sequence": 2, "type": "started", "wait_ms": 12.5 },
+    { "version": 1, "execution_id": "92a0dd4a-9539-42be-a6bb-a325a70bd89f", "sequence": 3, "type": "rewrite", "original_query": "駐車場はありますか？", "rewritten_query": "駐車場はありますか？", "rewrite_status": "unchanged", "rewrite_error_code": null, "rewrite_ms": 120.5 },
+    { "version": 1, "execution_id": "92a0dd4a-9539-42be-a6bb-a325a70bd89f", "sequence": 4, "type": "retrieval", "collection": "property-chunks-sarashina3-embedding", "property_names": [], "chunks": [] },
+    { "version": 1, "execution_id": "92a0dd4a-9539-42be-a6bb-a325a70bd89f", "sequence": 5, "type": "delta", "text": "資料から確認できません。" },
+    { "version": 1, "execution_id": "92a0dd4a-9539-42be-a6bb-a325a70bd89f", "sequence": 6, "type": "metrics", "timings": { "wait_ms": 12.5, "rewrite_ms": 120.5, "property_filter_ms": 1, "embedding_ms": 33, "search_ms": 16, "generation_ms": 200, "server_total_ms": 390, "other_ms": 7 }, "input_tokens": 50, "output_tokens": 20, "response_model": "gpt-6-luna", "reasoning_effort": "medium", "prompt_version": "rag-answer-v1" },
+    { "version": 1, "execution_id": "92a0dd4a-9539-42be-a6bb-a325a70bd89f", "sequence": 7, "type": "completed", "cited_ranks": [] }
+  ]
+}

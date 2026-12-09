@@ -1,0 +1,254 @@
+{
+  "source_root": "S:\\MyProjects\\rag",
+  "destination_root": "S:\\MyProjects\\rag_LINE",
+  "source_commit": null,
+  "reason": "Source is not a Git repository",
+  "imported_on": "2026-10-30 Asia/Tokyo",
+  "files": [
+    {
+      "source": "S:\\MyProjects\\rag\\apps\\web\\src\\lib\\account-policy.ts",
+      "destination": "apps/web/src/lib/account-policy.ts",
+      "sha256": "28140c86ce52a9379dbaef1735e46d4576c9aa2340c8baa0c209daf30c54e22a"
+    },
+    {
+      "source": "S:\\MyProjects\\rag\\apps\\web\\src\\lib\\chroma-reader.ts",
+      "destination": "apps/web/src/lib/chroma-reader.ts",
+      "sha256": "3cc98ccb677f58e12729971f9e94ced80b160e9a20dd5a0ccbe2f15f27f12ccf"
+    },
+    {
+      "source": "S:\\MyProjects\\rag\\apps\\web\\src\\lib\\run-policy.test.ts",
+      "destination": "apps/web/src/lib/run-policy.test.ts",
+      "sha256": "6280df7316eb7ab5e0e28b02d8e4445240763594e973ec34ee6dde881f675aeb"
+    },
+    {
+      "source": "S:\\MyProjects\\rag\\apps\\web\\src\\lib\\run-policy.ts",
+      "destination": "apps/web/src/lib/run-policy.ts",
+      "sha256": "294495c0d03892613cf8f0e9cce23c00da7d0ca511ff53d550a7471bc66da741"
+    },
+    {
+      "source": "S:\\MyProjects\\rag\\apps\\web\\src\\lib\\schedule.ts",
+      "destination": "apps/web/src/lib/schedule.ts",
+      "sha256": "2095348248250da37c552129cb6be56f3dd281dda70c28dd1b3a603fc943e453"
+    },
+    {
+      "source": "S:\\MyProjects\\rag\\evaluation\\__init__.py",
+      "destination": "evaluation/__init__.py",
+      "sha256": "7736a4a3bdec48563fc546f4c31ff5a9f21fbb65e9fff3f159683882a667a8f1"
+    },
+    {
+      "source": "S:\\MyProjects\\rag\\evaluation\\batch.py",
+      "destination": "evaluation/batch.py",
+      "sha256": "9bb3f82f267cb0430e7d3169ec99efc1985e3f6f28c0a9177e4f39c7c1feb567"
+    },
+    {
+      "source": "S:\\MyProjects\\rag\\evaluation\\judge.py",
+      "destination": "evaluation/judge.py",
+      "sha256": "97900f7128075b944a7d5aba3d2b06b8b5a2c68f9450d3fe3d4bb0f5c784b186"
+    },
+    {
+      "source": "S:\\MyProjects\\rag\\evaluation\\tests\\conftest.py",
+      "destination": "evaluation/tests/conftest.py",
+      "sha256": "df70064a57d20d72c73ff72503c297a594d517004e95c87e39202cf383aee85a"
+    },
+    {
+      "source": "S:\\MyProjects\\rag\\evaluation\\tests\\test_evaluation.py",
+      "destination": "evaluation/tests/test_evaluation.py",
+      "sha256": "df1dbb4d36ea10c4c1a219a9355bcc999f68d5170fac64c5779e301716d83984"
+    },
+    {
+      "source": "S:\\MyProjects\\rag\\packages\\contracts\\package.json",
+      "destination": "packages/contracts/package.json",
+      "sha256": "469629c7f5a75309f306139ea56abf06c2eaeef338705a825b5909830758a676"
+    },
+    {
+      "source": "S:\\MyProjects\\rag\\packages\\contracts\\research-spec.json",
+      "destination": "packages/contracts/research-spec.json",
+      "sha256": "bc0f6c426e3c10ac70201b9f4e6b75b708c65d093c649b3f7b945b5b4e42ad40"
+    },
+    {
+      "source": "S:\\MyProjects\\rag\\packages\\contracts\\schemas\\rag-event.schema.json",
+      "destination": "packages/contracts/schemas/rag-event.schema.json",
+      "sha256": "5507cf58c6d96db96bc990142869d34e7850ccd9c6ecb1516a2b0c450a77248a"
+    },
+    {
+      "source": "S:\\MyProjects\\rag\\packages\\contracts\\schemas\\rag-request.schema.json",
+      "destination": "packages/contracts/schemas/rag-request.schema.json",
+      "sha256": "4fa47014e00299fdc1377c0ea498eeef9bfc335019d5d1713bbbf2db0d398314"
+    },
+    {
+      "source": "S:\\MyProjects\\rag\\packages\\contracts\\src\\contracts.test.ts",
+      "destination": "packages/contracts/src/contracts.test.ts",
+      "sha256": "92d739f80676c7d2627f147dacc2902a22f60d55deb29b2648f2529692a55e43"
+    },
+    {
+      "source": "S:\\MyProjects\\rag\\packages\\contracts\\src\\generated\\rag-event.d.ts",
+      "destination": "packages/contracts/src/generated/rag-event.d.ts",
+      "sha256": "a75175e8f688505cd5ef825c0f9b221d4e9313f10054a7cf339d48a9ffdd77db"
+    },
+    {
+      "source": "S:\\MyProjects\\rag\\packages\\contracts\\src\\generated\\rag-request.d.ts",
+      "destination": "packages/contracts/src/generated/rag-request.d.ts",
+      "sha256": "a932cb93bc9fda8431d05e19ca187aec4a8595dffc1e194927a90a08ee22339d"
+    },
+    {
+      "source": "S:\\MyProjects\\rag\\packages\\contracts\\src\\index.ts",
+      "destination": "packages/contracts/src/index.ts",
+      "sha256": "d82037649b2377073d9d071ff16a0a62208788bee8ff100746c41fb7c33be29d"
+    },
+    {
+      "source": "S:\\MyProjects\\rag\\packages\\contracts\\src\\sse.ts",
+      "destination": "packages/contracts/src/sse.ts",
+      "sha256": "9a9bb84c743752e1e6ab76bf758e4c62cba4f4d4df50929b6e9dc182430cf948"
+    },
+    {
+      "source": "S:\\MyProjects\\rag\\pyproject.toml",
+      "destination": "pyproject.toml",
+      "sha256": "33a7f9a0545d92627ab2178748009a2632c635673eacdf741a7e07f5941ecc17"
+    },
+    {
+      "source": "S:\\MyProjects\\rag\\scripts\\export_contracts.py",
+      "destination": "scripts/export_contracts.py",
+      "sha256": "b0883354d4145e7d08eb66316c43c88d3bfdb63d1a0b237246e45a7a0966cc4a"
+    },
+    {
+      "source": "S:\\MyProjects\\rag\\scripts\\verify_bge_cloudflare.py",
+      "destination": "scripts/verify_bge_cloudflare.py",
+      "sha256": "dacd9e20650c6aad459f8b8710dd1a5c3a19973ea02da4bd08bcf440f045ee7d"
+    },
+    {
+      "source": "S:\\MyProjects\\rag\\scripts\\verify_pipeline.py",
+      "destination": "scripts/verify_pipeline.py",
+      "sha256": "55e5303a0620a4c07e17feae735d9579231a3c8674066de22ac70be911c9abc1"
+    },
+    {
+      "source": "S:\\MyProjects\\rag\\services\\rag\\src\\rag_service\\__init__.py",
+      "destination": "services/rag/src/rag_service/__init__.py",
+      "sha256": "3f19b379d201aa2f01f65e83e91754fbc74ddef97a9771f12667e38729b843a4"
+    },
+    {
+      "source": "S:\\MyProjects\\rag\\services\\rag\\src\\rag_service\\__main__.py",
+      "destination": "services/rag/src/rag_service/__main__.py",
+      "sha256": "41aba26ba1e3325916aa756c34873fa0b05d56f4ebef19b01b03094ccb3adb78"
+    },
+    {
+      "source": "S:\\MyProjects\\rag\\services\\rag\\src\\rag_service\\bge_compatibility.py",
+      "destination": "services/rag/src/rag_service/bge_compatibility.py",
+      "sha256": "da462ff0639448f64932afbac578edc5da21c1c2ed843cd2681c2eb3d3c480f7"
+    },
+    {
+      "source": "S:\\MyProjects\\rag\\services\\rag\\src\\rag_service\\cloud.py",
+      "destination": "services/rag/src/rag_service/cloud.py",
+      "sha256": "69e0e78817df6b8b142c4f8b260474543e5459fcab3a41dcaa3855a5d6ef5a34"
+    },
+    {
+      "source": "S:\\MyProjects\\rag\\services\\rag\\src\\rag_service\\cloudflare_bge.py",
+      "destination": "services/rag/src/rag_service/cloudflare_bge.py",
+      "sha256": "ef1d37390f5fece0a32ec7ddcf6289d29ff6ec4ab5678619a69a358726b102a5"
+    },
+    {
+      "source": "S:\\MyProjects\\rag\\services\\rag\\src\\rag_service\\contracts.py",
+      "destination": "services/rag/src/rag_service/contracts.py",
+      "sha256": "635904d1189bfc8116a1b7370c54af0cde17ebc34794ff278f123dadc5a530ec"
+    },
+    {
+      "source": "S:\\MyProjects\\rag\\services\\rag\\src\\rag_service\\diagnostics.py",
+      "destination": "services/rag/src/rag_service/diagnostics.py",
+      "sha256": "f52bcef2cc80924e63e53ae50dcf2bf017b26f77600cffc0152a90dfb5bf910f"
+    },
+    {
+      "source": "S:\\MyProjects\\rag\\services\\rag\\src\\rag_service\\embeddings.py",
+      "destination": "services/rag/src/rag_service/embeddings.py",
+      "sha256": "dd1fa70b3220c90c06755b35c98b43e981030c11fe1b2db8d72bc6c24051fbf5"
+    },
+    {
+      "source": "S:\\MyProjects\\rag\\services\\rag\\src\\rag_service\\evidence.py",
+      "destination": "services/rag/src/rag_service/evidence.py",
+      "sha256": "8398cf1f5c0a1faec66321f34ada4ceb0442fcb58a68287eb34f040c68403bf0"
+    },
+    {
+      "source": "S:\\MyProjects\\rag\\services\\rag\\src\\rag_service\\limiter.py",
+      "destination": "services/rag/src/rag_service/limiter.py",
+      "sha256": "af2625ad178849d035535c9fbbdb2dbfdfaf4141fe6d19cf68f8e06a3ddfb66e"
+    },
+    {
+      "source": "S:\\MyProjects\\rag\\services\\rag\\src\\rag_service\\main.py",
+      "destination": "services/rag/src/rag_service/main.py",
+      "sha256": "631cd6b640d4731ff929f1a4823afa6fb6f3bfcb6b4821fbb6099f7f144d350d"
+    },
+    {
+      "source": "S:\\MyProjects\\rag\\services\\rag\\src\\rag_service\\pipeline.py",
+      "destination": "services/rag/src/rag_service/pipeline.py",
+      "sha256": "1bb8e177056c922b6fd1cb3bf8bb70936e06d896aa2b44abf1773055e40224e7"
+    },
+    {
+      "source": "S:\\MyProjects\\rag\\services\\rag\\src\\rag_service\\settings.py",
+      "destination": "services/rag/src/rag_service/settings.py",
+      "sha256": "82ae920c7d86242cf976aefdc1133a2a0ee640a0561eaa48c6423f9158ce20e7"
+    },
+    {
+      "source": "S:\\MyProjects\\rag\\services\\rag\\src\\rag_service\\spec.py",
+      "destination": "services/rag/src/rag_service/spec.py",
+      "sha256": "92d7d7414bd5c541703cda1aa95fe07f86f8c787214178ddc11bef9a13e5b549"
+    },
+    {
+      "source": "S:\\MyProjects\\rag\\services\\rag\\tests\\test_cloud.py",
+      "destination": "services/rag/tests/test_cloud.py",
+      "sha256": "79565f0322147efd59e3639a052c1a9b1c029fda5c3078ac64ce8064d41836b9"
+    },
+    {
+      "source": "S:\\MyProjects\\rag\\services\\rag\\tests\\test_cloudflare_bge.py",
+      "destination": "services/rag/tests/test_cloudflare_bge.py",
+      "sha256": "70693c1abd248b1a888a28a17a84e0d1ee14a6a7be883d3e0d6c1221c421bb41"
+    },
+    {
+      "source": "S:\\MyProjects\\rag\\services\\rag\\tests\\test_diagnostics.py",
+      "destination": "services/rag/tests/test_diagnostics.py",
+      "sha256": "6dda9a4d08216c7423b2297cc94af82c90b1a89d48a22c6f572d71ebe22d2c9c"
+    },
+    {
+      "source": "S:\\MyProjects\\rag\\services\\rag\\tests\\test_evidence.py",
+      "destination": "services/rag/tests/test_evidence.py",
+      "sha256": "de9f47a7afd1750ac08b226667b41a620dd626121176714450e1a9789047dded"
+    },
+    {
+      "source": "S:\\MyProjects\\rag\\services\\rag\\tests\\test_foundation.py",
+      "destination": "services/rag/tests/test_foundation.py",
+      "sha256": "cc27013f486903f46ca3b57f5da1504521f71d5be8938a9700f53c5e3e6e8c1b"
+    },
+    {
+      "source": "S:\\MyProjects\\rag\\services\\rag\\tests\\test_pipeline.py",
+      "destination": "services/rag/tests/test_pipeline.py",
+      "sha256": "6156b3dfaeb20b1fdc50b286ed2f31b17549b47a2e4f597946a4cc458ec62d40"
+    },
+    {
+      "source": "S:\\MyProjects\\rag\\services\\rag\\tests\\test_rag_endpoint.py",
+      "destination": "services/rag/tests/test_rag_endpoint.py",
+      "sha256": "fdd2669d71e472bf20a4f492fdc5d863a766552f46b747df5be2d527fa70fcdc"
+    },
+    {
+      "source": "S:\\MyProjects\\rag\\services\\rag\\tests\\test_sarashina.py",
+      "destination": "services/rag/tests/test_sarashina.py",
+      "sha256": "817ee29dd98223ed1d3a52f59be2b8976bbfd1e22c8fe0c4e3649aceebea388f"
+    },
+    {
+      "source": "S:\\MyProjects\\rag\\tests\\fixtures\\evidence.json",
+      "destination": "tests/fixtures/evidence.json",
+      "sha256": "1835f1863074a66254d032fca7642fea652060b2bf02bf922217c8d97c8df097"
+    },
+    {
+      "source": "S:\\MyProjects\\rag\\tests\\fixtures\\invalid-wire.json",
+      "destination": "tests/fixtures/invalid-wire.json",
+      "sha256": "e6d59b00bc8a0547d23d3cdeab700c6638f9a3672cd336ef7d85e448d389c776"
+    },
+    {
+      "source": "S:\\MyProjects\\rag\\tests\\fixtures\\wire.json",
+      "destination": "tests/fixtures/wire.json",
+      "sha256": "4629e06ea3028fbf5073350cb8cedab3d6adce3fc1b5feb2761604a18ebfce77"
+    },
+    {
+      "source": "S:\\MyProjects\\rag\\uv.lock",
+      "destination": "uv.lock",
+      "sha256": "a4cc8b5c48d142f54f378b441129649508f37af1fe75a61ad68862d5231170ab"
+    }
+  ]
+}

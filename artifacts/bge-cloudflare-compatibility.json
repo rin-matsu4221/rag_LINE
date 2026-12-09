@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "status": "passed",
+  "model_id": "BAAI/bge-m3",
+  "api_model": "@cf/baai/bge-m3",
+  "collection": "property-chunks-bge-m3",
+  "dimensions": 1024,
+  "metric": "cosine",
+  "query_prefix": "",
+  "normalization": "l2",
+  "min_cosine_threshold": 0.995,
+  "verified_at": "2026-12-02T04:09:00.193458Z",
+  "account_sha256": "7118831d950c1e1437dd0389f3b3220251839ce7b200cbdbb111200971baacb5",
+  "collection_id": "pinecone:web-rebuild-20261202-v1-e39a7088:e39a70886b94c7038d20b7716b298010326de06c7c3ad0210bffd6d3dee90972",
+  "corpus_count": 275,
+  "samples": [
+    {
+      "chunk_id_sha256": "ca250f08a3ee6d200bb5e3dfde0d502ed5286dd9f4796dafbcc73d6071921c57",
+      "document_sha256": "6ea73036c7d3fd992cc233f5a06d8f681dd1a6c6de259860ef7596792c7b2bd1",
+      "cosine": 1.0,
+      "top5_overlap": 5
+    },
+    {
+      "chunk_id_sha256": "d82d338755064e578de58c5bcaf320c9d0c9b7cf337a3f4032d7049c46b2d189",
+      "document_sha256": "801092e58403fa381f820046f97a9319527b930e7ec2dc3710fc980876e06590",
+      "cosine": 0.9999961327305685,
+      "top5_overlap": 5
+    },
+    {
+      "chunk_id_sha256": "f1f87f4347bac6c5592d5dde898b8f6f7277da3492ed85b20d8caa5a097921c4",
+      "document_sha256": "fef33923bf002b282f39666821bc2c911b8f712c89a51dda6387623ed1b07c75",
+      "cosine": 1.0,
+      "top5_overlap": 5
+    },
+    {
+      "chunk_id_sha256": "d828462c06d80b47de7bfaf41ee1b1638a0d351f9483c91140e1d34ed565b94b",
+      "document_sha256": "38432eae3fd0e5272ff53d892fbbd2549d413d6f80ecacf73c3a3c8702f6ffcc",
+      "cosine": 1.0,
+      "top5_overlap": 5
+    },
+    {
+      "chunk_id_sha256": "5e1f629607a70e2948a1b8df74ec92594bdbbb3c858e1d0060f5298393c63416",
+      "document_sha256": "d05a7e0d123227e0e51299f974dda01a11c6ba2a80a303d38d4c62a21d80ca82",
+      "cosine": 0.9999974849357319,
+      "top5_overlap": 5
+    },
+    {
+      "chunk_id_sha256": "d890df74fc0511f6c8198cc8d2ab5c29c038973535fba52216ad8cf63298e8c2",
+      "document_sha256": "a1eb659f07e18093caa89ad16dbcf323ee1a0acfde324b2408ed3ddc4069e56e",
+      "cosine": 0.9999977297267535,
+      "top5_overlap": 5
+    },
+    {
+      "chunk_id_sha256": "63e6ace449e167ff26318d10e5d6b3a98b3441efee9aca1ff63dcba8f8b105a9",
+      "document_sha256": "1b2c4b04dc0514d3c575ac32b02e4c430a8d01c0f88912eb62355c8627182086",
+      "cosine": 1.0,
+      "top5_overlap": 5
+    },
+    {
+      "chunk_id_sha256": "b0241e9a328e6785847001a63ea8e894e8296efc612a2e79b930b5c2d9a4ff1b",
+      "document_sha256": "0d363a53eb5c32c0f2a08206446461eae9f94a5f6cdb3b9d4f9fde996a6f3f80",
+      "cosine": 0.9999983988987068,
+      "top5_overlap": 5
+    },
+    {
+      "chunk_id_sha256": "1b644dedafe064079891db0d385c462d11689de8ec4eb5e2c0934ece5bb78f2f",
+      "document_sha256": "e87e26e8b8a77138c69aff3357cd1c79c387aad67aa547e72da38f347610d2f0",
+      "cosine": 0.9999982946946904,
+      "top5_overlap": 5
+    },
+    {
+      "chunk_id_sha256": "3584898d9b603028241ac457803864edaffc9ea24e46effa7ef18d2e5717a45b",
+      "document_sha256": "869237225a498904b4b595040ae2aff379a1979b32b5b08e2c1b4ca439d5cf59",
+      "cosine": 0.9999979928474098,
+      "top5_overlap": 5
+    },
+    {
+      "chunk_id_sha256": "13dd199b754737a5ce93080f391337b79ba72d42368005f11461858e15575e82",
+      "document_sha256": "50895ae934ec303a7c8988e290c7a9570028c663780a2f6580001e7599d34541",
+      "cosine": 0.9999982902335514,
+      "top5_overlap": 5
+    },
+    {
+      "chunk_id_sha256": "6de4eacdcf07d616e6b64c6f0a5be69ce7bb73277685884608a65ffb94648aa3",
+      "document_sha256": "f29df2895155be1c20361f2b0d59146af26a1664e1e2218505c3e6c7caadedcb",
+      "cosine": 0.9999985411906771,
+      "top5_overlap": 5
+    }
+  ]
+}

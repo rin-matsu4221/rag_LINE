@@ -1,0 +1,118 @@
+{
+  "$defs": {
+    "HistoryMessage": {
+      "additionalProperties": false,
+      "properties": {
+        "role": {
+          "enum": [
+            "user",
+            "assistant"
+          ],
+          "title": "Role",
+          "type": "string"
+        },
+        "content": {
+          "maxLength": 20000,
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Content",
+          "type": "string"
+        }
+      },
+      "required": [
+        "role",
+        "content"
+      ],
+      "title": "HistoryMessage",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "description": "Server-to-server only. Participants cannot select an embedding model.",
+  "properties": {
+    "version": {
+      "const": 1,
+      "title": "Version",
+      "type": "integer"
+    },
+    "execution_id": {
+      "format": "uuid",
+      "title": "Execution Id",
+      "type": "string"
+    },
+    "client_request_id": {
+      "format": "uuid",
+      "title": "Client Request Id",
+      "type": "string"
+    },
+    "embedding_model": {
+      "enum": [
+        "sarashina3-embedding",
+        "BAAI/bge-m3",
+        "text-embedding-3-small",
+        "text-embedding-3-large"
+      ],
+      "title": "Embedding Model",
+      "type": "string"
+    },
+    "query": {
+      "maxLength": 20000,
+      "minLength": 1,
+      "pattern": "\\S",
+      "title": "Query",
+      "type": "string"
+    },
+    "property_mode": {
+      "anyOf": [
+        {
+          "enum": [
+            "kumagawa",
+            "takajo",
+            "both"
+          ],
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Property Mode"
+    },
+    "retrieval_mode": {
+      "anyOf": [
+        {
+          "enum": [
+            "rerank_shared",
+            "rerank_scoped"
+          ],
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Retrieval Mode"
+    },
+    "history": {
+      "items": {
+        "$ref": "#/$defs/HistoryMessage"
+      },
+      "maxItems": 10,
+      "title": "History",
+      "type": "array"
+    }
+  },
+  "required": [
+    "version",
+    "execution_id",
+    "client_request_id",
+    "embedding_model",
+    "query",
+    "history"
+  ],
+  "title": "RagRequest",
+  "type": "object",
+  "$schema": "https://json-schema.org/draft/2020-12/schema"
+}

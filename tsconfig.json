@@ -1,0 +1,5 @@
+{
+  "compilerOptions": { "target": "ES2022", "lib": ["ES2022", "DOM", "DOM.Iterable"], "module": "ESNext", "moduleResolution": "Bundler", "resolveJsonModule": true, "esModuleInterop": true, "strict": true, "skipLibCheck": true, "jsx": "react-jsx", "noEmit": true, "allowJs": false },
+  "include": ["apps/web/src/**/*.ts", "apps/web/src/**/*.tsx", "src/**/*.ts", "scripts/**/*.ts", "tests/**/*.ts", "packages/contracts/src/**/*.ts"],
+  "exclude": ["node_modules", "**/*.test.ts", "apps/web/.next"]
+}

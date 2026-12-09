@@ -1,0 +1,15 @@
+{
+  "version": "research-v3-workers-ai",
+  "retrieval": { "metric": "cosine", "top_k": 5, "hybrid": false, "reranking": false },
+  "rewrite_history_pairs": 5,
+  "timezone": "Asia/Tokyo",
+  "models": [
+    { "id": "sarashina3-embedding", "dimensions": 1536, "provider": "sarashina", "collection": "property-chunks-sarashina3-embedding", "query_prefix": "", "document_prefix": "", "query_task_type": "RETRIEVAL_QUERY", "document_task_type": "RETRIEVAL_DOCUMENT" },
+    { "id": "BAAI/bge-m3", "dimensions": 1024, "provider": "cloudflare-workers-ai", "api_model": "@cf/baai/bge-m3", "collection": "property-chunks-bge-m3", "query_prefix": "", "document_prefix": "" },
+    { "id": "text-embedding-3-small", "dimensions": 1536, "provider": "openai", "collection": "property-chunks-openai-small", "query_prefix": "", "document_prefix": "" },
+    { "id": "text-embedding-3-large", "dimensions": 3072, "provider": "openai", "collection": "property-chunks-openai-large", "query_prefix": "", "document_prefix": "" }
+  ],
+  "legacy_models": [
+    { "id": "cl-nagoya/ruri-v3-310m", "dimensions": 768, "provider": "retired", "collection": "property-chunks-ruri", "query_prefix": "検索クエリ: ", "document_prefix": "検索文書: " }
+  ]
+}

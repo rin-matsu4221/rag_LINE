@@ -1,0 +1,14 @@
+{
+  "scope": "line-formal",
+  "approvedBy": "",
+  "approvedAt": "",
+  "settingsHash": "",
+  "confirmations": {
+    "webOperationalSettings": false,
+    "sarashinaDocumentTask": false,
+    "bgeCompatibility": false,
+    "liveLineLiff": false,
+    "backupRestore": false
+  },
+  "notes": "After actual verification, use npm run ops -- snapshot. Review inactivity enabled/disabled and wait, all inherited operational values, time windows, prompts, history and LINE presentation. Do not mark checks true without evidence."
+}
